@@ -1,0 +1,4 @@
+PySide6-Essentials==6.12.1
+uiautomation==2.0.29
+pypinyin==0.55.0
+pyperclip==1.11.0
